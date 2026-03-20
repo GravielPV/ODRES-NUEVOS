@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia Odres Nuevos | Bienvenidos</title>
+    <meta name="description" content="Iglesia Odres Nuevos - Una comunidad de fe, esperanza y amor en Bajos de Haina, San Cristóbal. Únete a nosotros en adoración.">
+    <meta name="theme-color" content="#1a56db">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Iglesia Odres Nuevos | Bienvenidos">
+    <meta property="og:description" content="Una comunidad de fe, esperanza y amor en Bajos de Haina, San Cristóbal. Únete a nosotros en adoración.">
+    <meta property="og:image" content="imagenes/logo.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Iglesia Odres Nuevos | Bienvenidos">
+    <meta name="twitter:description" content="Una comunidad de fe, esperanza y amor en Bajos de Haina, San Cristóbal.">
+    <meta name="twitter:image" content="imagenes/logo.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpg">
+    <link rel="apple-touch-icon" href="imagenes/logo.jpg">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== MOBILE OVERLAY ===== -->
+    <div class="mobile-overlay"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#inicio" class="navbar-logo">
+                <img src="imagenes/logo.jpg" alt="Logo Iglesia Odres Nuevos">
+                <span>Odres Nuevos</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#ubicacion">Contacto</a></li>
+            </ul>
+            <div class="navbar-countdown">
+                <span class="nc-label">Próximo servicio</span>
+                <div class="nc-timer">
+                    <div class="nc-group"><span id="countdown-days">00</span><small>días</small></div>
+                    <span class="nc-sep">:</span>
+                    <div class="nc-group"><span id="countdown-hours">00</span><small>hrs</small></div>
+                    <span class="nc-sep">:</span>
+                    <div class="nc-group"><span id="countdown-mins">00</span><small>min</small></div>
+                    <span class="nc-sep">:</span>
+                    <div class="nc-group"><span id="countdown-secs">00</span><small>seg</small></div>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <img src="imagenes/619889962_17922429159217953_6393968357770887553_n.jpg" alt="Iglesia Odres Nuevos">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Bienvenidos a Iglesia Odres Nuevos</h1>
+            <p>Un lugar donde la fe se renueva, los corazones se transforman y juntos caminamos en el propósito de Dios.</p>
+            <a href="#ubicacion" class="btn-primary">Visítanos</a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ===== CARRUSEL ===== -->
+    <section class="carousel-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Momentos Especiales</h2>
+                <div class="divider">
+                    <span></span>
+                    <div class="dot"></div>
+                    <span></span>
+                </div>
+                <p>Revive los mejores momentos de nuestra comunidad de fe</p>
+            </div>
+            <div class="carousel-wrapper fade-in">
+                <!-- Main carousel -->
+                <div class="carousel" role="region" aria-label="Galería de momentos especiales" tabindex="0">
+                    <div class="carousel-track">
+                        <div class="carousel-slide active">
+                            <img src="imagenes/605056130_17868537312512898_2436680294434478416_n.jpg" alt="Congregación reunida en servicio dominical de Iglesia Odres Nuevos">
+                            <div class="carousel-caption">Bienvenidos a Odres Nuevos</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/618710305_18119921386563604_7810483042002801638_n.jpg" loading="lazy" alt="Comunidad de fe reunida en adoración congregacional">
+                            <div class="carousel-caption">Unidos en adoración</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/619889962_17922429159217953_6393968357770887553_n.jpg" loading="lazy" alt="Miembros de la iglesia compartiendo momentos de comunión">
+                            <div class="carousel-caption">Momentos que marcan vidas</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/639770127_18086053025170248_6743820041681731979_n.jpg" loading="lazy" alt="Familia de la Iglesia Odres Nuevos en actividad especial">
+                            <div class="carousel-caption">Familia Odres Nuevos</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/640144128_18086053007170248_2960681599981725175_n.jpg" loading="lazy" alt="Ministerio de alabanza durante servicio de adoración">
+                            <div class="carousel-caption">Transformando vidas</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/640400009_18086052941170248_3903586810431598021_n.jpg" loading="lazy" alt="Miembros de la iglesia en comunión fraterna">
+                            <div class="carousel-caption">Comunión entre hermanos</div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="imagenes/642353793_18086052989170248_5382298837140369083_n.jpg" loading="lazy" alt="Momento de oración y adoración en Iglesia Odres Nuevos">
+                            <div class="carousel-caption">Gloria a Dios</div>
+                        </div>
+                    </div>
+                    <!-- Counter -->
+                    <div class="carousel-counter"><span class="current-num">01</span> / <span class="total-num">07</span></div>
+                    <!-- Nav buttons -->
+                    <div class="carousel-nav">
+                        <button class="carousel-btn prev" aria-label="Imagen anterior">&#10094;</button>
+                        <button class="carousel-btn next" aria-label="Imagen siguiente">&#10095;</button>
+                    </div>
+                    <!-- Progress bar -->
+                    <div class="carousel-progress"></div>
+                </div>
+                <!-- Thumbnails -->
+                <div class="carousel-thumbs">
+                    <div class="carousel-thumb active"><img src="imagenes/605056130_17868537312512898_2436680294434478416_n.jpg" alt="Miniatura: servicio dominical"></div>
+                    <div class="carousel-thumb"><img src="imagenes/618710305_18119921386563604_7810483042002801638_n.jpg" loading="lazy" alt="Miniatura: adoración congregacional"></div>
+                    <div class="carousel-thumb"><img src="imagenes/619889962_17922429159217953_6393968357770887553_n.jpg" loading="lazy" alt="Miniatura: momentos de comunión"></div>
+                    <div class="carousel-thumb"><img src="imagenes/639770127_18086053025170248_6743820041681731979_n.jpg" loading="lazy" alt="Miniatura: actividad especial"></div>
+                    <div class="carousel-thumb"><img src="imagenes/640144128_18086053007170248_2960681599981725175_n.jpg" loading="lazy" alt="Miniatura: servicio de adoración"></div>
+                    <div class="carousel-thumb"><img src="imagenes/640400009_18086052941170248_3903586810431598021_n.jpg" loading="lazy" alt="Miniatura: comunión fraterna"></div>
+                    <div class="carousel-thumb"><img src="imagenes/642353793_18086052989170248_5382298837140369083_n.jpg" loading="lazy" alt="Miniatura: oración y adoración"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VERSÍCULO FLOTANTE ===== -->
+    <div class="versiculo-float" id="versiculo-float">
+        <button class="versiculo-float-toggle" aria-label="Versículo del día" title="Versículo del día">📖</button>
+        <div class="versiculo-float-card">
+            <p class="versiculo-float-text" id="versiculo-text">Cargando versículo...</p>
+            <cite class="versiculo-float-ref" id="versiculo-ref"></cite>
+        </div>
+    </div>
+
+    <!-- ===== NOSOTROS ===== -->
+    <section class="section about-section" id="nosotros">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Sobre Nosotros</h2>
+                <div class="divider">
+                    <span></span>
+                    <div class="dot"></div>
+                    <span></span>
+                </div>
+                <p>Conoce nuestra historia, misión y visión como comunidad de fe</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image fade-in-left">
+                    <img src="imagenes/618710305_18119921386563604_7810483042002801638_n.jpg" loading="lazy" alt="Comunidad de Iglesia Odres Nuevos reunida en adoración">
+                </div>
+                <div class="about-text fade-in-right">
+                    <h3>Nuestra Misión</h3>
+                    <h2>Transformando vidas a través de la fe</h2>
+                    <p>
+                        Iglesia Odres Nuevos es una comunidad cristiana comprometida con la predicación del evangelio,
+                        el discipulado y el servicio a nuestra comunidad. Creemos en el poder transformador de la
+                        Palabra de Dios y en la obra del Espíritu Santo en la vida de cada persona.
+                    </p>
+                    <p>
+                        Nuestro deseo es ser una iglesia donde cada persona encuentre un hogar espiritual,
+                        crezca en su relación con Dios y descubra el propósito para el cual fue creada.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="icon">✦</div>
+                            <span>Comunidad de fe</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="icon">✦</div>
+                            <span>Adoración genuina</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="icon">✦</div>
+                            <span>Discipulado activo</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="icon">✦</div>
+                            <span>Servicio al prójimo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section class="section services-section" id="servicios">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nuestros Servicios</h2>
+                <div class="divider">
+                    <span></span>
+                    <div class="dot"></div>
+                    <span></span>
+                </div>
+                <p>Actividades y ministerios para toda la familia</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">🙏</div>
+                    <h3>Culto Dominical</h3>
+                    <p>Únete a nosotros cada domingo para un tiempo de adoración, alabanza y enseñanza de la Palabra de Dios que transformará tu vida.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">📖</div>
+                    <h3>Estudio Bíblico</h3>
+                    <p>Profundiza en el conocimiento de las Escrituras a través de nuestros estudios semanales diseñados para fortalecer tu fe.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🎵</div>
+                    <h3>Alabanza y Adoración</h3>
+                    <p>Nuestro ministerio de música te invita a expresar tu amor a Dios a través de la alabanza y la adoración congregacional.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Ministerio Familiar</h3>
+                    <p>Fortalecemos los lazos familiares con actividades, consejería y enseñanzas que promueven hogares saludables en Cristo.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🧑‍🤝‍🧑</div>
+                    <h3>Grupos de Jóvenes</h3>
+                    <p>Un espacio dinámico donde los jóvenes pueden crecer en comunidad, desarrollar su liderazgo y vivir su fe de manera relevante.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🤝</div>
+                    <h3>Acción Social</h3>
+                    <p>Servimos a nuestra comunidad con amor y compasión, llevando esperanza y ayuda a quienes más lo necesitan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALERÍA ===== -->
+    <section class="section gallery-section" id="galeria">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Galería</h2>
+                <div class="divider">
+                    <span></span>
+                    <div class="dot"></div>
+                    <span></span>
+                </div>
+                <p>Momentos que reflejan la vida y el amor de nuestra comunidad</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/640400009_18086052941170248_3903586810431598021_n.jpg" loading="lazy" alt="Miembros de la iglesia en momento de comunión">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/640467578_18086053016170248_4603378785212639078_n.jpg" loading="lazy" alt="Congregación caminando juntos en la fe">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/641214692_18086052932170248_2506348333097368552_n.jpg" loading="lazy" alt="Servicio especial de gracia y verdad">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/641319242_18086052971170248_4378971546715897527_n.jpg" loading="lazy" alt="Expresión del amor de Cristo en la comunidad">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/642353793_18086052989170248_5382298837140369083_n.jpg" loading="lazy" alt="Adoración y alabanza congregacional">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/619299621_18119921377563604_2301566819103507789_n.jpg" loading="lazy" alt="Crecimiento espiritual en la Palabra de Dios">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/619889962_17922429159217953_6393968357770887553_n.jpg" loading="lazy" alt="Actividad comunitaria de la iglesia">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/625051958_18104280604813136_2267951366645334751_n.jpg" loading="lazy" alt="Servicio de adoración con el ministerio de música">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <img src="imagenes/605111523_17868537303512898_6794887004033286837_n.jpg" loading="lazy" alt="Comunidad de fe y esperanza reunida">
+                    <div class="gallery-overlay"><span>🔍</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== UBICACIÓN Y CONTACTO ===== -->
+    <section class="section location-section" id="ubicacion">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Ubicación y Contacto</h2>
+                <div class="divider">
+                    <span></span>
+                    <div class="dot"></div>
+                    <span></span>
+                </div>
+                <p>Te esperamos con los brazos abiertos</p>
+            </div>
+            <div class="location-grid">
+                <div class="location-info fade-in-left">
+                    <h3>¿Cómo llegar?</h3>
+                    <p>Estamos ubicados en un lugar accesible para toda la comunidad. No dudes en visitarnos, siempre hay un lugar para ti.</p>
+                    <a href="https://www.google.com/maps?q=18.41264,-70.03231" target="_blank" rel="noopener noreferrer" class="location-detail location-detail-link">
+                        <div class="loc-icon">📍</div>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Bajos de Haina, San Cristóbal, RD</p>
+                        </div>
+                    </a>
+                    <div class="location-detail">
+                        <div class="loc-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>janispared@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="location-detail">
+                        <div class="loc-icon">📱</div>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (829) 555-2929</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="location-map fade-in-right">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3000!2d-70.03231!3d18.41264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDI0JzQ1LjUiTiA3MMKwMDEnNTYuMyJX!5e0!3m2!1ses!2sdo!4v1710000000000!5m2!1ses!2sdo"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación Iglesia Odres Nuevos">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Iglesia Odres Nuevos</h3>
+                    <p>Somos una comunidad de fe comprometida con la transformación de vidas a través del amor de Dios. Te invitamos a ser parte de esta gran familia.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/odresnuevos_ad/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" title="YouTube" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#ubicacion">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-schedule">
+                    <h4>Horarios</h4>
+                    <p>☀️ Domingos: 9:00 AM - 12:00 PM</p>
+                    <p>🌙 Miércoles: 7:00 PM - 9:00 PM</p>
+                    <p>📖 Viernes: 7:30 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Iglesia Odres Nuevos. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox">
+        <button class="lightbox-close" aria-label="Cerrar">&times;</button>
+        <button class="lightbox-prev" aria-label="Anterior">&#10094;</button>
+        <img src="" alt="Imagen ampliada">
+        <button class="lightbox-next" aria-label="Siguiente">&#10095;</button>
+    </div>
+
+
+
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" aria-label="Volver arriba" title="Volver arriba">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
